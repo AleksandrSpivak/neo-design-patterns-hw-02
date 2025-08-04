@@ -1,0 +1,26 @@
+{
+  "name": "neo-design-patterns-hw-02",
+  "version": "1.0.0",
+  "description": "Проведено архітектурний рефакторинг, дотримуючись принципів SOLID, та реалізувано систему повідомлень, яка може бути масштабована, легко підтримувана та модульна.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AleksandrSpivak/neo-design-patterns-hw-02.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AleksandrSpivak/neo-design-patterns-hw-02/issues"
+  },
+  "homepage": "https://github.com/AleksandrSpivak/neo-design-patterns-hw-02#readme",
+  "devDependencies": {
+    "@types/node": "^24.2.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}

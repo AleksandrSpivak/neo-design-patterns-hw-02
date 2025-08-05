@@ -1,10 +1,10 @@
-import { INotificationChannel, ILogger } from "../core/interfaces";
+import { INotificationChannel, ILogger, IUser } from "../core/interfaces";
 
 export class PushNotification implements INotificationChannel {
   constructor(private logger: ILogger) {}
 
-  send(recipient: string, message: string): void {
-    this.logger.log(`Sending PUSH to ${recipient}`);
-    console.log(`Push sent to ${recipient}: ${message}`);
+  send(user: IUser, message: string): void {
+    this.logger.log(`Sending PUSH to ${user.deviceToken}`);
+    console.log(`Push sent to ${user.deviceToken}: ${message}`);
   }
 }

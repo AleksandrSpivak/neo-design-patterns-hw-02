@@ -3,7 +3,7 @@ export interface ILogger {
 }
 
 export interface INotificationChannel {
-  send(recipient: string, message: string): void;
+  send(user: IUser, message: string): void;
 }
 
 export interface INotificationService {
